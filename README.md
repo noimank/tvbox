@@ -48,5 +48,10 @@ ipv6测试地址：
 
 有些直播无法观看有可能是你的网络不支持ipv6，请检查自己的网络环境
 
+# 6.电视直播软件
+
+1.FreeTV/视界通（推荐）： https://github.com/wangjiayun110-art/iptv-web
+2.mytv（已经不维护）：https://github.com/sakana164/mytv-android
+
 
 
